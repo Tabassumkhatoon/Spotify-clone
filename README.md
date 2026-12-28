@@ -1,1 +1,1 @@
-# i am create spotify clone using - HTML and CSS.
+# I am create spotify clone using - HTML and CSS.
